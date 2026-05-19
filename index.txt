@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cássia Nascimento | Nutrição no Climatério & Menopausa</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Plus Jakarta Sans', sans-serif; background:#fdfaff; color:#1e293b; overflow-x:hidden; }
+    
+    .hero-bg {
+      background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.7)), 
+                  url('/img/hero_cassia.webp');
+      background-size: cover; background-position: center;
+    }
+
+    .glass { backdrop-filter: blur(12px); background: rgba(255,255,255,0.9); }
+    
+    .btn-glow { 
+      background: linear-gradient(to right, #7c3aed, #6d28d9);
+      animation: pulse-soft 2.5s infinite; 
+    }
+    
+    @keyframes pulse-soft {
+      0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(124, 58, 237, 0.4); }
+      70% { transform: scale(1.02); box-shadow: 0 0 0 15px rgba(124, 58, 237, 0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(124, 58, 237, 0); }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fixed top-0 w-full z-50 glass border-b border-purple-100">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div class="font-extrabold text-xl tracking-tighter text-purple-700 uppercase">
+        Cássia <span class="text-slate-900">Nascimento</span>
+      </div>
+      <a href="https://api.whatsapp.com/send/?phone=5521987768501" target="_blank" class="hidden md:block bg-purple-600 text-white px-6 py-2.5 rounded-full font-bold hover:bg-purple-700 transition shadow-md">
+        Agendar Consulta
+      </a>
+    </div>
+  </header>
+
+  <section class="hero-bg min-h-screen flex items-center pt-24">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 items-center gap-12">
+      <div>
+        <span class="bg-purple-100 text-purple-700 px-4 py-1.5 rounded-full font-bold text-xs uppercase tracking-widest mb-6 inline-block">
+          Estratégia Hormonal 40+
+        </span>
+        <h1 class="text-4xl lg:text-7xl font-extrabold leading-tight text-slate-900 mb-6 italic">
+          Entenda o seu corpo na <span class="text-purple-600">maturidade.</span>
+        </h1>
+        <p class="text-lg text-slate-600 mb-10 leading-relaxed max-w-lg">
+          Ajuste seu metabolismo e domine as mudanças do Climatério e Menopausa através de uma nutrição estratégica e personalizada.
+        </p>
+        <a href="https://api.whatsapp.com/send/?phone=5521987768501" target="_blank" class="btn-glow inline-block text-white px-10 py-5 rounded-2xl font-black text-center text-lg shadow-xl">
+          Quero começar meu ajuste agora
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl lg:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">O que mudou por aí?</h2>
+        <p class="text-slate-500 text-lg italic">Não é apenas "idade", é um novo ciclo que exige uma nova estratégia.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-3xl bg-purple-50/50 border border-purple-100">
+          <i data-lucide="thermometer-sun" class="text-purple-600 mb-6 w-10 h-10"></i>
+          <h3 class="text-xl font-bold mb-4">Metabolismo Lento</h3>
+          <p class="text-slate-600 leading-relaxed">Aquele ganho de peso repentino, especialmente na região abdominal, que parece não responder aos métodos antigos.</p>
+        </div>
+        <div class="p-8 rounded-3xl bg-purple-50/50 border border-purple-100">
+          <i data-lucide="cloud-lightning" class="text-purple-600 mb-6 w-10 h-10"></i>
+          <h3 class="text-xl font-bold mb-4">Fogachos e Humor</h3>
+          <p class="text-slate-600 leading-relaxed">Calores noturnos e oscilações de humor que afetam sua qualidade de vida, sono e produtividade diária.</p>
+        </div>
+        <div class="p-8 rounded-3xl bg-purple-50/50 border border-purple-100">
+          <i data-lucide="brain-circuit" class="text-purple-600 mb-6 w-10 h-10"></i>
+          <h3 class="text-xl font-bold mb-4">Confusão Hormonal</h3>
+          <p class="text-slate-600 leading-relaxed">A sensação de não reconhecer o próprio corpo. Vamos trazer de volta o equilíbrio que você merece.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center">
+      <h2 class="text-3xl lg:text-5xl font-extrabold text-slate-900 mb-12">Como vamos trabalhar:</h2>
+      <div class="grid md:grid-cols-2 gap-10 w-full max-w-4xl text-left">
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+          <h4 class="text-purple-700 font-black text-sm uppercase mb-2">Pilar 01</h4>
+          <h3 class="text-2xl font-bold mb-4">Ajuste do Metabolismo</h3>
+          <p class="text-slate-600">Nutrição focada em sinalização hormonal correta para destravar a queima de gordura após os 40 anos.</p>
+        </div>
+        <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200">
+          <h4 class="text-purple-700 font-black text-sm uppercase mb-2">Pilar 02</h4>
+          <h3 class="text-2xl font-bold mb-4">Estratégia Hormonal</h3>
+          <p class="text-slate-600">Alimentos e suplementação baseada em ciência para amenizar sintomas e proteger sua saúde óssea e cardiovascular.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-white" id="sobre">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="order-2 lg:order-1">
+        <h2 class="text-3xl lg:text-5xl font-extrabold mb-8 text-slate-900">Cássia Nascimento</h2>
+        <p class="text-slate-600 text-lg leading-relaxed mb-6">Nutricionista no Rio de Janeiro, dedicada exclusivamente a ajudar mulheres no Climatério e Menopausa a recuperarem sua autoestima e saúde.</p>
+        <p class="text-slate-600 text-lg leading-relaxed font-semibold italic border-l-4 border-purple-600 pl-4">"Minha missão é fazer você entender o seu corpo e dar a ele exatamente o que ele precisa nesta nova fase."</p>
+        <div class="mt-10 flex items-center gap-4 text-purple-700">
+          <i data-lucide="map-pin"></i>
+          <span class="font-bold">Atendimento Presencial no Rio de Janeiro e Online</span>
+        </div>
+      </div>
+      <div class="order-1 lg:order-2">
+        <img src="/img/cassia.webp" alt="Cássia Nascimento" class="rounded-[2.5rem] w-full aspect-[3/4] object-cover shadow-2xl bg-purple-50">
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 bg-purple-900 text-white text-center">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-4xl lg:text-6xl font-extrabold mb-8">Sua saúde não pode esperar.</h2>
+      <a href="https://api.whatsapp.com/send/?phone=5521987768501" target="_blank" class="bg-white text-purple-900 px-12 py-6 rounded-2xl font-black text-xl hover:bg-slate-100 transition shadow-2xl">
+        Falar com a Nutri no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <script>lucide.createIcons();</script>
+</body>
+</html>
